@@ -142,6 +142,24 @@ Peer-to-peer career mentorship for Tier-2/3 college students: AI career assistan
 
 </details>
 
+## 🌫️ Featured Project: SaansSaaf
+
+**GenAI-powered Urban Air Quality Assistant for Indian families**
+Helps families and communities navigate severe winter smog with personalised daily routines, indoor air hacks and sustainable alternatives, and explains the direct impact of every choice.
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit-1f7a5a?style=for-the-badge&logo=vercel&logoColor=white)](https://clean-air-seven.vercel.app/)
+[![Source Code](https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/sohamsharma21/CleanAir)
+
+**What it does**
+- 📍 Live AQI and 48-hour forecast for your location (Open-Meteo, CPCB categories)
+- 🤖 Personalised plan from Gemini using structured output, based on your family and lifestyle
+- 🔁 What-if calculator showing CO₂ and exposure change for each choice
+- 🗣️ English and Hindi, installable PWA, accessible and mobile-first
+
+**Built with:** Next.js · TypeScript · Tailwind CSS · Gemini API · Open-Meteo · Vercel · Google Antigravity
+
+> Built for PromptWars Virtual, Challenge 6.
+
 ---
 
 ## 🧪 Water Chemistry
