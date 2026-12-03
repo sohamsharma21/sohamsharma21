@@ -142,7 +142,7 @@ Peer-to-peer career mentorship for Tier-2/3 college students: AI career assistan
 
 </details>
 
-## 🌫️ Featured Project: SaansSaaf
+## 🌫️ Featured Project: Clean Air
 
 **GenAI-powered Urban Air Quality Assistant for Indian families**
 Helps families and communities navigate severe winter smog with personalised daily routines, indoor air hacks and sustainable alternatives, and explains the direct impact of every choice.
@@ -158,7 +158,7 @@ Helps families and communities navigate severe winter smog with personalised dai
 
 **Built with:** Next.js · TypeScript · Tailwind CSS · Gemini API · Open-Meteo · Vercel · Google Antigravity
 
-> Built for PromptWars Virtual, Challenge 6.
+> Built for Google Prompt Wars Virtual, Challenge 6.
 
 ---
 
